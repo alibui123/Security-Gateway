@@ -1,0 +1,24 @@
+# Core libraries
+python-dateutil>=2.8.2
+numpy>=1.25.0
+pandas>=2.1.0
+
+# HTTP & Networking
+requests>=2.31.0
+urllib3>=2.0.4
+
+# Presidio for PII detection and anonymization
+presidio-analyzer>=2.3.0
+presidio-anonymizer>=2.3.0
+
+# NLP & Text processing
+regex>=2025.10.15
+spacy>=3.7.0
+nltk>=3.9.1
+
+# Optional utilities
+tqdm>=4.66.1
+python-dotenv>=1.0.0
+
+# LLM Integration
+# Ollama client uses urllib/request, no pip install required beyond requests/urllib3
